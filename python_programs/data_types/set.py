@@ -1,0 +1,15 @@
+a={7,2,9,22,45,34,6}
+b={2,5,8,2,6,90,4,2}
+print(type(a))
+# a.add(20)
+# a.update({5,4,10})
+# print(a)
+# a.remove(2.4)
+# print(a)
+# a.pop()
+# print(a)
+print(a.union(b))
+print(a.intersection(b))
+print(a.difference(b))
+print(a.issubset(b))
+print(a.issuperset(b))

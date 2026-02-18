@@ -1,0 +1,11 @@
+a=10
+b=4.2
+#print(type(a))
+print(a)
+print(type(b))
+a=True
+print(type(a))
+c=4.5
+print(int(c))
+d=4
+print(float(d))
